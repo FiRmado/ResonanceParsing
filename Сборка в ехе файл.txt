@@ -1,0 +1,3 @@
+pyinstaller -F --noconsole --icon=xml304t_2027.ico XMLparsing2027.py
+
+pyinstaller -F --noconsole --icon=xml304t_2027.ico --add-data "xml304t_2027.png;." --add-data "xml304t_2027.ico;." --collect-all customtkinter XMLparsing2027.py
