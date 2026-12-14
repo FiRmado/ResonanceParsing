@@ -19,9 +19,9 @@ VSVersionInfo(
                         StringStruct('CompanyName', 'FiRmado App'),  # Имя компании
                         StringStruct('FileDescription', 'Програма аналізу продажів та експорту даних у форматі Excel.'),  # Описание файла
                         StringStruct('FileVersion', '1.0.4.1'),  # Версия файла
-                        StringStruct('InternalName', 'XMLparsing.py'),  # Внутреннее имя файла
+                        StringStruct('InternalName', 'XMLparsing2027.py'),  # Внутреннее имя файла
                         StringStruct('LegalCopyright', '© 2027 FiRmado App'),  # Копирайт
-                        StringStruct('OriginalFilename', 'XMLparsing.exe'),  # Оригинальное имя файла
+                        StringStruct('OriginalFilename', 'XMLparsing2027.exe'),  # Оригинальное имя файла
                         StringStruct('ProductName', 'XMLparsing'),  # Имя продукта
                         StringStruct('ProductVersion', '1.0.4.1')  # Версия продукта
                     ]
